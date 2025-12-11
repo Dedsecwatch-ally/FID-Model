@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Data
+data/
+*.jpg
+*.png
+*.jpeg
+
+# Models
+models/*.pth
+models/*.pt
+
+# Environment
+.env
+.venv
+env/
+venv/
+.DS_Store

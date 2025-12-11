@@ -1,0 +1,11 @@
+{
+    "data_dir": "data/UTKFace",
+    "batch_size": 32,
+    "img_size": 224,
+    "epochs": 20,
+    "lr": 0.001,
+    "num_bins": 101,
+    "device": "mps",
+    "num_workers": 2,
+    "checkpoint_path": "models/best_age_model.pth"
+}
